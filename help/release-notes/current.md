@@ -21,10 +21,10 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 772379fc5c641fcde07165a2beb2d49e964b481d
+source-git-commit: b48085c8209c0802f6f2d321865bd1a1ee786139
 workflow-type: tm+mt
-source-wordcount: '358'
-ht-degree: 9%
+source-wordcount: '324'
+ht-degree: 10%
 ---
 
 # Adobe Managed Services의 Cloud Manager 2026.11.0 릴리스 노트 {#release-notes}
@@ -48,29 +48,37 @@ Adobe Managed Services의 [!UICONTROL Cloud Manager] 2026.11.0 릴리스에 대�
 
 ## 새로운 기능 {#new-features}
 
-AMS 릴리스의 2026년 11월 Cloud Manager에는 중요한 새로운 기능이 없습니다.
+### AEM Managed Services용 웹 계층 파이프라인 {#web-tier-pipelines}
 
+이제 Cloud Manager은 AMS 프로그램에 전용 웹 계층 파이프라인을 지원하므로 팀이 전체 스택 배포와 독립적으로 Dispatcher 및 웹 계층 구성을 배포할 수 있습니다. 이렇게 하면 불필요한 전체 파이프라인 실행을 줄이면서 웹 계층 변경 사항을 더 빠르게 반복할 수 있습니다.
+
+웹 계층 파이프라인이 구성되면 전체 스택 파이프라인은 배포 충돌을 방지하기 위해 해당 환경에 대한 웹 계층 배포를 자동으로 건너뜁니다. 웹 계층 파이프라인을 제거하면 기본 배포 동작이 자동으로 복원됩니다. <!-- CMGR-27553 -->
+
+[웹 계층 구성 파이프라인](/help/overview/ci-cd-pipelines.md#web-tier-config-pipelines)을 참조하십시오.
 
 ## Beta 프로그램 {#beta-program}
 
-일반 릴리스 이전에 예정된 기능에 독점적으로 액세스하려면 Cloud Manager의 베타 프로그램에 참여하십시오.
+현재 사용 가능한 베타 프로그램 기회가 없습니다.
+
+<!--
+To get exclusive access to upcoming features before their general release, participate in Cloud Manager's beta programs.
 
 >[!IMPORTANT]
 >
->Beta 릴리스에는 문제가 포함되어 있으며 어떤 종류의 보증도 없이 제공됩니다. Adobe은 베타 릴리스를 유지, 수정, 업데이트, 변경, 수정 또는 기타 지원(Adobe 지원 서비스 등을 통해)할 의무가 없습니다. 고객은 위험을 감수하고 베타 릴리스를 사용합니다. Beta 릴리스의 올바른 기능이나 성능 또는 관련 설명서나 자료에 의존하지 마십시오. Beta의 기능 및 API는 예고 없이 변경될 수 있습니다. Beta 릴리스를 사용하는 것은 전적으로 고객 자신의 책임입니다.
+>Beta releases contain issues and are provided without warranty of any kind. Adobe has no obligation to maintain, correct, update, change, modify or otherwise support (through Adobe Support Services or otherwise) the beta releases. Customers use beta releases at their own risk. Do not rely on the correct functioning or performance of beta releases, or on any accompanying documentation or materials. Features and APIs in beta are subject to change without notice. Any use of the beta releases is entirely at the customer's own risk.
 
-현재 다음 Beta 프로그램 영업 기회를 사용할 수 있습니다.
-
-### AEM Managed Services용 웹 계층 파이프라인 {#web-tier-pipelines}
-
-이제 Cloud Manager은 AMS 프로그램에 전용 웹 계층 파이프라인을 지원하므로 팀이 전체 스택 배포와 독립적으로 Dispatcher 및 웹 계층 구성을 배포할 수 있습니다. 이렇게 하면 불필요한 전체 파이프라인 실행을 줄이면서 웹 계층 변경 사항을 더 빠르게 반복할 수 있습니다. 웹 계층 파이프라인이 구성되면 전체 스택 파이프라인은 배포 충돌을 방지하기 위해 해당 환경에 대한 웹 계층 배포를 자동으로 건너뜁니다. 웹 계층 파이프라인을 제거하면 기본 배포 동작이 자동으로 복원됩니다.
-
-Beta에 참여하려면 Adobe 고객 성공 엔지니어에게 자세한 내용을 문의하십시오.
-
+The following beta program opportunity is currently available:
+-->
 
 ## 버그 수정 {#bug-fixes}
 
-* 배포 후 보안 테스트가 간헐적으로 실패합니다. Adobe Managed Services 프로그램에서는 배포 후 보안 테스트의 SSL 구성 검사가 많은 프로그램에서 간헐적으로 실패하고 다시 시도하면 실패하여 불필요한 파이프라인 오류가 발생합니다. 확인이 업데이트되어 더 이상 잘못 실패하지 않습니다. (CMGR-79870)
+
+* 대규모 프로젝트에서 코드 품질 검사에 실패합니다. 코드 품질(SonarQube) 스캔은 멀티기가바이트 디버그 로그를 생성하고 특정 번들 라이브러리를 스캔할 때 종료되어 빌드가 실패합니다. 영향을 받는 프로젝트에서 정상적으로 완료되도록 스캔이 수정되었습니다. (CMGR-80025)
+
+* 사이트 사용 CSV 내보내기에 월 레이블이 1개월 이동되었습니다. 라이선스 > 사이트 사용 세부 정보 페이지에서 CSV 내보내기는 UTC 이후 시간대의 사용자에 대해 월 레이블이 1개월 앞으로 이동했음을 보여 줍니다. 이제 사용자의 시간대에 관계없이 내보내기에 올바른 월 레이블이 표시됩니다. (CMGR-80903)
+
+* 액세스 토큰 이름을 다시 사용하면 더 이상 기존 토큰을 덮어쓰지 않습니다. 프로그램 내에서 기존 액세스 토큰 이름을 다시 사용하면 공유 토큰이 덮어쓰기되고 중복 액세스 비밀이 생성됩니다. 이제 Cloud Manager은 토큰 이름 재사용을 올바르게 처리하므로 실수로 덮어쓰거나 중복되지 않습니다. (CMGR-81236)
+
 
 <!--
 Known Issues {#known-issues}
