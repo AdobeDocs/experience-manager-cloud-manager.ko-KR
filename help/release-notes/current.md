@@ -1,6 +1,6 @@
 ---
-title: Cloud Manager 2026.10.0 릴리스 노트
-description: Adobe Managed Services의 Cloud Manager 2026.10.0 릴리스에 대해 알아봅니다.
+title: Cloud Manager 2026.11.0 릴리스 노트
+description: Adobe Managed Services의 Cloud Manager 2026.11.0 릴리스에 대해 알아봅니다.
 feature: Release Information
 exl-id: cc1dc94b-129d-4de7-8e57-8fc5dcba7d9f
 TQID: 'https://experienceleague.adobe.com/4zfTpSYuFwrJZ-oeL1SObT14v2Rd--Z1hKn5JllHAro'
@@ -21,34 +21,34 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 14893646d1f46cf53a9b5e40123a28613fdb9f6d
+source-git-commit: 772379fc5c641fcde07165a2beb2d49e964b481d
 workflow-type: tm+mt
 source-wordcount: '358'
 ht-degree: 9%
 ---
 
-# Adobe Managed Services의 Cloud Manager 2026.10.0 릴리스 노트 {#release-notes}
+# Adobe Managed Services의 Cloud Manager 2026.11.0 릴리스 노트 {#release-notes}
 
 <!-- add "hold: true" to metadata above to be able to commit/merge to Main WITHOUT Publishig -->
 
 <!-- RELEASE WIKI  https://wiki.corp.adobe.com/display/DMSArchitecture/Cloud+Manager+2025.04.0+Release -->
 
-Adobe Managed Services의 [!UICONTROL Cloud Manager] 2026.10.0 릴리스에 대해 알아봅니다.
+Adobe Managed Services의 [!UICONTROL Cloud Manager] 2026.11.0 릴리스에 대해 알아봅니다.
 
 또한 [최신 Adobe Experience Manager as a Cloud Service 릴리스 정보](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/release-notes/home)도 살펴보십시오.
 
 ## 릴리스 일자 {#release-date}
 
-[!UICONTROL Cloud Manager] 2026.10.0의 릴리스 날짜는 2026년 10월 1일 목요일입니다.
+[!UICONTROL Cloud Manager] 2026.11.0의 릴리스 날짜는 2026년 11월 5일 목요일입니다.
 <!-- There are no significant new features or bug fixes in the May Cloud Manager release. -->
 
-다음 예정 릴리스는 2026년 11월 5일 목요일입니다.
+다음 예정 릴리스는 2026년 12월 3일 목요일입니다.
 
 <!-- SAVE FOR FUTURE POSSIBLE USE There are no significant new features or bug fixes in the May Cloud Manager release. -->
 
 ## 새로운 기능 {#new-features}
 
-AMS 릴리스의 2026년 10월 Cloud Manager에는 중요한 새로운 기능이 없습니다.
+AMS 릴리스의 2026년 11월 Cloud Manager에는 중요한 새로운 기능이 없습니다.
 
 
 ## Beta 프로그램 {#beta-program}
@@ -70,7 +70,7 @@ Beta에 참여하려면 Adobe 고객 성공 엔지니어에게 자세한 내용�
 
 ## 버그 수정 {#bug-fixes}
 
-* 배포 후 보안 테스트가 간헐적으로 실패합니다. Adobe Managed Services 프로그램에서는 배포 후 보안 테스트의 SSL 구성 검사가 많은 프로그램에서 간헐적으로 실패하고 다시 시도하면 실패하여 불필요한 파이프라인 오류가 발생합니다. 수표가 안정되어 더 이상 예기치 않게 실패하지 않습니다. (CMGR-79870)
+* 배포 후 보안 테스트가 간헐적으로 실패합니다. Adobe Managed Services 프로그램에서는 배포 후 보안 테스트의 SSL 구성 검사가 많은 프로그램에서 간헐적으로 실패하고 다시 시도하면 실패하여 불필요한 파이프라인 오류가 발생합니다. 확인이 업데이트되어 더 이상 잘못 실패하지 않습니다. (CMGR-79870)
 
 <!--
 Known Issues {#known-issues}
