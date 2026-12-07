@@ -7,9 +7,9 @@ user-guide-description: Cloud Manager를 사용하여 클라우드에서 AMS용 
 feature-set: Experience Manager Cloud Manager, Experience Manager
 feature: Cloud Manager
 role: Admin
-source-git-commit: 772379fc5c641fcde07165a2beb2d49e964b481d
+source-git-commit: 926226d135d82a2176aba41410ead98d0f3b5ec4
 workflow-type: tm+mt
-source-wordcount: '342'
+source-wordcount: '343'
 ht-degree: 85%
 ---
 
@@ -76,6 +76,7 @@ ht-degree: 85%
 + 릴리스 정보 {#release-notes}
   + [최신](/help/release-notes/current.md)
   + 2026 {#rn-2026}
+    + [2026.11.0](/help/release-notes/2026/2026-11-0.md)
     + [2026.10.0](/help/release-notes/2026/2026-10-0.md)
     + [2026.9.0](/help/release-notes/2026/2026-9-0.md)
     + [2026.8.0](/help/release-notes/2026/2026-8-0.md)
