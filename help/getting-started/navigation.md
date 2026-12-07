@@ -14,13 +14,11 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: dac18093bc590afbd33e358582b3f1c703ce23e1
+source-git-commit: 4c1dca61c567664d247782accf2a73b548eff8d4
 workflow-type: tm+mt
-source-wordcount: 1640
-ht-degree: 36%
-
+source-wordcount: '1551'
+ht-degree: 37%
 ---
-
 # Cloud Manager UI 탐색 {#navigation}
 
 Cloud Manager UI가 구성되는 방식과 프로그램 및 환경을 관리하기 위해 탐색하는 방법을 알아봅니다.
@@ -59,14 +57,13 @@ Cloud Manager UI는 주로 두 가지 그래픽 인터페이스로 구성됩니�
 
 | 영역 | 설명 |
 | --- | --- |
-| ![메뉴 아이콘, 햄버거 표시](https://spectrum.adobe.com/static/icons/workflow_18/Smock_ShowMenu_18_N.svg) | 개별 프로그램의 특정 부분에 대한 탭에 대한 액세스를 제공하는 드롭다운 메뉴.<br>프로그램에 있는 서비스 유형(AMS 또는 AEMaaCS)을 확인하려면 이 문서의 [프로그램 카드 섹션](#program-cards)을 참조하세요. |
+| 메뉴 아이콘, 햄버거 표시 | 개별 프로그램의 특정 부분에 대한 탭에 대한 액세스를 제공하는 드롭다운 메뉴.<br>프로그램에 있는 서비스 유형(AMS 또는 AEMaaCS)을 확인하려면 이 문서의 [프로그램 카드 섹션](#program-cards)을 참조하세요. |
 | ![Adobe 빨강 및 흰색 아이콘](/help/getting-started/assets/AdobeLogoWhiteOnRed.svg) Cloud Manager | Cloud Manager의 위치에 관계없이 Cloud Manager의 **내 프로그램** 콘솔을 열려면 클릭하세요. |
 | *`Name of selected organization`* | 조직 선택기는 현재 로그인한 조직을 표시합니다(이 예에서는 *Foundation Internal*). Adobe ID이 여러 조직과 연결되어 있는 경우 을 클릭하여 다른 조직으로 전환합니다. |
 | ![피드백 아이콘](/help/getting-started/assets/AppComment.svg) 피드백 | Cloud Manager에 대한 피드백을 Adobe에 제공하려면 클릭하십시오. |
-| ![AI 길잡이 아이콘](/help/getting-started/assets/AIChat.svg) | AI Assistant는 AEM 관련 쿼리에 대한 답변 찾기를 간소화하도록 설계된 대화형 인터페이스를 제공합니다. [AI 길잡이](https://experienceleague.adobe.com/ko/docs/experience-manager-65/content/ai-in-aem/ai-assistant/ai-assistant-in-aem#) 보기 |
-| ![도움말 아이콘](https://spectrum.adobe.com/static/icons/workflow_18/Smock_HelpOutline_18_N.svg) | 학습 및 지원 리소스에 대한 빠른 액세스를 제공하려면 클릭하십시오. |
+| 도움말 아이콘 | 학습 및 지원 리소스에 대한 빠른 액세스를 제공하려면 클릭하십시오. |
 | ![흰색 벨 아이콘](/help/getting-started/assets/Bell.svg) | 현재 할당된 미완료 [알림](/help/using/notifications.md)을(를) 보려면 클릭하세요. |
-| ![앱 아이콘](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Apps_18_N.svg) | AEM 홈 페이지와 AEM 솔루션 간에 빠르게 이동하려면 클릭하십시오. |
+| 앱 아이콘 | AEM 홈 페이지와 AEM 솔루션 간에 빠르게 이동하려면 클릭하십시오. |
 | *`Dynamic Account icon`* | **계정 설정** 및 **프로그램 설정**&#x200B;에 액세스하거나 로그아웃하려면 사용자 사진을 클릭하세요.<br>사용자 사진을 추가하지 않도록 선택한 경우 위의 도구 모음 이미지에 표시된 대로 아이콘이 임의로 할당됩니다. |
 
 <!--
@@ -118,8 +115,8 @@ call-to-action 및 통계 섹션은 조직에 대한 집계 데이터를 제공�
   * 생성 일자
   * 프로그램 이름
   * 상태
-* ![정렬 순서 아래로 아이콘](https://spectrum.adobe.com/static/icons/workflow_18/Smock_SortOrderDown_18_N.svg) / ![정렬 순서 위로 아이콘](https://spectrum.adobe.com/static/icons/workflow_18/Smock_SortOrderUp_18_N.svg) 프로그램을 각각 위나 아래로 정렬합니다.
-* ![기본 눈금 보기 아이콘](https://spectrum.adobe.com/static/icons/workflow_18/Smock_ClassicGridView_18_N.svg) / ![텍스트 글머리 기호 아이콘 또는 목록](https://spectrum.adobe.com/static/icons/workflow_18/Smock_TextBulleted_18_N.svg) 프로그램을 각각 눈금 형식 또는 목록 형식으로 봅니다.
+* 정렬 순서 아래로 / 정렬 순서 위로 아이콘 - 각각 프로그램을 위나 아래로 정렬합니다.
+* 클래식 그리드 보기 아이콘 / 텍스트 글머리 기호 아이콘 또는 목록 - 그리드 양식 또는 목록 양식으로 프로그램을 각각 볼 수 있습니다.
 
 #### 프로그램 카드 {#program-cards}
 
@@ -136,11 +133,11 @@ call-to-action 및 통계 섹션은 조직에 대한 집계 데이터를 제공�
 * 구성된 솔루션
 * 생성일
 
-프로그램에 대한 추가 정보를 빠르게 액세스하려면 ![정보 아이콘](/help/getting-started/assets/Info.svg)을 클릭하세요(목록 보기에서 유용함).
+프로그램에 대한 추가 정보를 빠르게 액세스하려면 정보 아이콘을 클릭합니다(목록 보기에서 유용함).
 
 ![Cloud Manager AMS의 정보 팝업](/help/getting-started/assets/cloud-manager-information-view.png)
 
-![기타 아이콘, 줄임표](https://spectrum.adobe.com/static/icons/workflow_18/Smock_More_18_N.svg)를 클릭하면 프로그램에서 수행할 수 있는 추가 작업에 액세스할 수 있습니다.
+자세히 아이콘 줄임표를 클릭하면 프로그램에서 수행할 수 있는 추가 작업에 액세스할 수 있습니다.
 
 ![프로그램의 줄임표 버튼](/help/getting-started/assets/cloud-manager-program-ellipsis.png)
 
